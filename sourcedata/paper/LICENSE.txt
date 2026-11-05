@@ -1,0 +1,9 @@
+Paper: Time-Normalization Approach for fNIRS Data During Tasks with High Variability in Duration
+DOI: https://doi.org/10.3390/s25061768
+Journal / year: Sensors 2025
+File: 10.3390_s25061768.pdf (sha256 a870728de6fbbf7f03f00207f1e7da732c2c7ef52558b300ce461e980975ae4d, 6407343 bytes)
+Downloaded from: https://lirias.kuleuven.be/retrieve/97d0d3cf-9564-457e-b002-a073c82f814c (final URL https://lirias.kuleuven.be/retrieve/97d0d3cf-9564-457e-b002-a073c82f814c)
+Version: submittedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W4408415363 location https://lirias.kuleuven.be/handle/20.500.12942/769986 field "license" = 'cc-by'; retrieved 2026-11-05T11:17:17Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

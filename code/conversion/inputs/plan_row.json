@@ -1,0 +1,18 @@
+{
+ "id": "zenodo_10124955",
+ "cid": "zenodo:10124955",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "1.26",
+ "participants": "4",
+ "format": "snirf",
+ "device": "NIRx",
+ "licence": "CC-BY-NC-4.0",
+ "size_gb": "0.04",
+ "n_files": "1",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/10124955",
+ "title": "Time-normalization approach for fNIRS data during tasks with high variability in duration"
+}

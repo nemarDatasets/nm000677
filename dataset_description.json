@@ -1,5 +1,5 @@
 {
-  "Name": "Time-normalization approach for fNIRS data during tasks with high variability in duration",
+  "Name": "fNIRS during variable-duration tasks in developmental coordination disorder (Falivene et al. 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
