@@ -1,0 +1,140 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Falivene, Anna": {
+      "orcid": "0009-0001-2438-5924",
+      "affiliations": [
+        {
+          "name": "Scientific Institute IRCCS E. Medea, 23842 Bosisio Parini, Italy"
+        }
+      ]
+    },
+    "Johnson, Charlotte": {
+      "orcid": "0000-0002-7540-1437",
+      "affiliations": [
+        {
+          "name": "Research Group MOVANT, Department of Rehabilitation Sciences and Physiotherapy (REVAKI), University of Antwerp, 2610 Wilrijk, Belgium"
+        },
+        {
+          "name": "Research Centre (REVAL), Faculty of Rehabilitation Sciences and Physiotherapy, Hasselt University, 3590 Diepenbeek, Belgium"
+        }
+      ]
+    },
+    "Klingels, Katrijn": {},
+    "Meyns, Pieter": {
+      "orcid": "0000-0003-2218-187X",
+      "affiliations": [
+        {
+          "name": "Research Centre (REVAL), Faculty of Rehabilitation Sciences and Physiotherapy, Hasselt University, 3590 Diepenbeek, Belgium"
+        }
+      ]
+    },
+    "Verbecque, Evi": {
+      "orcid": "0000-0001-8116-1620",
+      "affiliations": [
+        {
+          "name": "Research Centre (REVAL), Faculty of Rehabilitation Sciences and Physiotherapy, Hasselt University, 3590 Diepenbeek, Belgium"
+        }
+      ]
+    },
+    "Hallemans, Ann": {
+      "orcid": "0000-0003-4101-5279",
+      "affiliations": [
+        {
+          "name": "Research Group MOVANT, Department of Rehabilitation Sciences and Physiotherapy (REVAKI), University of Antwerp, 2610 Wilrijk, Belgium"
+        }
+      ]
+    },
+    "Biffi, Emilia": {
+      "orcid": "0000-0002-2568-9735",
+      "affiliations": [
+        {
+          "name": "IRCCS Eugenio Medea",
+          "identifier": "https://ror.org/05ynr3m75",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Piazza, Caterina": {
+      "orcid": "0000-0003-3379-695X",
+      "affiliations": [
+        {
+          "name": "Scientific Institute IRCCS E. Medea, 23842 Bosisio Parini, Italy"
+        }
+      ]
+    },
+    "Crippa, Alessandro": {
+      "orcid": "0000-0002-3407-0352",
+      "affiliations": [
+        {
+          "name": "Scientific Institute IRCCS E. Medea, 23842 Bosisio Parini, Italy"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.10124956",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3390/s25061768",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000677",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000677",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Time-normalization approach for fNIRS data during tasks with high variability in duration",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "52.15 MB (25 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder and four typically developing. Participants performed three motor and balance control tasks of variable duration: alternate stair touching, leaning, and walking. The data support a time-normalization approach for analyzing fNIRS signals during self-paced tasks and are provided in BIDS-NIRS format as SNIRF files.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm. The probe was designed with the fOLD toolbox. Recordings cover three tasks (alternate stair touching, leaning left/right, walking) with self-paced trials of different lengths. Raw CW intensity data were converted to BIDS-NIRS without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "developmental coordination disorder"
+    },
+    {
+      "term": "time normalization"
+    },
+    {
+      "term": "motor control"
+    },
+    {
+      "term": "balance"
+    },
+    {
+      "term": "children"
+    }
+  ],
+  "source_hash": "5946c64accc3ff57e1a5392dc6f8e341d5c867c2b23ef6ddb381a93dce4e4a94"
+}
