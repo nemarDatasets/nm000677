@@ -1,0 +1,10 @@
+{
+  "TaskName": "Leaning",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 60,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 310.149,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH"
+}

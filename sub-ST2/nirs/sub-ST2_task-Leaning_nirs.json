@@ -1,0 +1,9 @@
+{
+  "TaskName": "Leaning",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 60,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 298.353,
+  "RecordingType": "continuous"
+}

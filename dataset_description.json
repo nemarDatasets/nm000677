@@ -1,0 +1,37 @@
+{
+  "Name": "Time-normalization approach for fNIRS data during tasks with high variability in duration",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Falivene, Anna",
+    "Johnson, Charlotte",
+    "Klingels, Katrijn",
+    "Meyns, Pieter",
+    "Verbecque, Evi",
+    "Hallemans, Ann",
+    "Biffi, Emilia",
+    "Piazza, Caterina",
+    "Crippa, Alessandro"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.10124956",
+    "https://zenodo.org/doi/10.5281/zenodo.10124955",
+    "https://doi.org/10.3390/s25061768"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "f39c2bb7ec",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.10124956",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.10124955"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/s25061768)."
+}

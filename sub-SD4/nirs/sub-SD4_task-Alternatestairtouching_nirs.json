@@ -1,0 +1,10 @@
+{
+  "TaskName": "Alternatestairtouching",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 60,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 129.86,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH"
+}

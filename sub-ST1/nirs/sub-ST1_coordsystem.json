@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Optode positions as stored in the source file probe (3-D, mm). The source does not state the frame; the paper states the probe was designed with the fOLD toolbox. Positions were not transformed or replaced by a template."
+}

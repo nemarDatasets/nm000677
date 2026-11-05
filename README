@@ -1,0 +1,60 @@
+# Time-normalization approach for fNIRS data during tasks with high variability in duration
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This dataset is related to fNIRS data that were collected during three different motor/balance control tasks in eight children (4 children with developmental coordination disorder (DCD) and 4 typically developing (TD) children). More specifically, the tasks performed are: -alternate stair touching [...]
+
+## Source
+
+- Repository: zenodo (zenodo:10124955)
+- Dataset DOI: https://doi.org/10.5281/zenodo.10124956
+- URL: https://zenodo.org/doi/10.5281/zenodo.10124955
+- Creators (repository metadata): Falivene, Anna; Johnson, Charlotte; Klingels, Katrijn; Meyns, Pieter; Verbecque, Evi; Hallemans, Ann; Biffi, Emilia; Piazza, Caterina; Crippa, Alessandro
+- Publication year: 2025
+- Licence stated by the source: CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/legalcode)
+- Associated paper: doi:10.3390/s25061768 (Time-Normalization Approach for fNIRS Data During Tasks with High Variability in Duration) [paper link (confirmed, reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 24 of 24 selected (snirf files in the release); subjects: 8; total duration: 1.257 h.
+- fNIRS recording files found by the census, by format: {'snirf': 24}. Only the snirf files were converted.
+- Tasks (BIDS task labels): Alternatestairtouching, Leaning, Walking.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1440}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 8 converted subjects. Columns group come from the source participants.tsv or the recording file headers (8 subjects).
+- group holds the prefix of the source code (SD or ST). The release does not define the prefixes; its description states 4 children with developmental coordination disorder (DCD) and 4 typically developing (TD) children, which matches 4 SD and 4 ST codes.
+- Paper (doi:10.3390/s25061768): eight children aged 8-10 years. Per-child age and sex are not in the release.
+- Census value, population: clinical: developmental coordination disorder (source: metadata text).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 24 of 24 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). Coordinate frame: Optode positions as stored in the source file probe (3-D, mm). The source does not state the frame; the paper states the probe was designed with the fOLD toolbox. Positions were not transformed or replaced by a template.
+- Census position class: (b) 3D positions, subject/unstated frame.
+
+## Events
+
+- 168 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- 10 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
+- trial_type is the SNIRF stim name: steps (alternate stair touching), LeanL / LeanR (leaning left / right), BWA (walking). Durations are those stored in the source stim data (self-paced trials of different lengths).
+- Condition labels found by the census: LeanR; steps; BWA; LeanL.
+
+## Known gaps
+
+- Source ST_3 leaning recording: both of its (identical) stim groups label all 10 events LeanR; the other leaning recordings have 5 LeanL and 5 LeanR. Kept as in the source..
+- For each child the three task files share one acquisition date and number and their time vectors start at different offsets; they appear to be task segments of one recording session..
+

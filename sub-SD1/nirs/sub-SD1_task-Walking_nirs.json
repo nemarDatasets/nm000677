@@ -1,0 +1,10 @@
+{
+  "TaskName": "Walking",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 60,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 132.71,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH"
+}
