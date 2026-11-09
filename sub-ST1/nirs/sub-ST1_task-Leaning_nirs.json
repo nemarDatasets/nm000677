@@ -5,5 +5,23 @@
   "NIRSSourceOptodeCount": 8,
   "NIRSDetectorOptodeCount": 15,
   "RecordingDuration": 271.122,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "ManufacturersModelName": "NIRSport2",
+  "NIRSPlacementScheme": [
+    "FC3",
+    "FCz",
+    "FC4",
+    "C1",
+    "C2",
+    "CP3",
+    "CPz",
+    "CP4",
+    "FC1",
+    "FC2",
+    "C3",
+    "Cz",
+    "C4",
+    "CP1",
+    "CP2"
+  ]
 }
