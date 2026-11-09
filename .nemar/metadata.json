@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during variable-duration tasks in developmental coordination disorder (Falivene et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder and four typically developing, during three motor and balance tasks of variable duration: alternate stair touching, leaning, and walking. The data were acquired with a NIRx continuous-wave system at 760 and 850 nm and are provided in BIDS-NIRS (SNIRF) format. The dataset supports time-normalization approaches for analysing fNIRS data from self-paced tasks.",
-  "methods_description": "Continuous-wave fNIRS (NIRx, 760 and 850 nm) was recorded in children during alternate stair touching, leaning left/right, and walking tasks. The probe was designed with the fOLD toolbox. Events are self-paced trials of different durations. Recordings were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder (DCD) and four typically developing, during three motor and balance tasks of variable duration: alternate stair touching, leaning, and walking. Data were acquired with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS format (SNIRF) with event annotations. It supports the development of time-normalization approaches for fNIRS analysis of self-paced tasks.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 device (760/850 nm, about 10 Hz) using 8 sources and a set of detectors covering motor-related cortical areas, with the probe designed using the fOLD toolbox. Children performed alternate stair touching, leaning, and walking tasks from the Kids-BESTest. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -96,6 +96,11 @@
     },
     {
       "term": "time normalization"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -118,6 +123,11 @@
       "identifier": "https://nemar.org/dataset/nm000677",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.10124955",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -140,5 +150,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "d88bd7d52832ba56cc370ca3ab0fd09371e064fff0cbc7bb9e29b190b601102d"
+  "source_hash": "78d9d6d90cdaf9510ab2998b325b6ccbacc25cc9b54cbdce4f0f2212aa98b840"
 }
