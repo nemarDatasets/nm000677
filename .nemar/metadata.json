@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during variable-duration tasks in developmental coordination disorder (Falivene et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder (DCD) and four typically developing, during three motor and balance tasks of variable duration: alternate stair touching, leaning, and walking. Data were acquired with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS format (SNIRF) with event annotations. It supports the development of time-normalization approaches for fNIRS analysis of self-paced tasks.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 device (760/850 nm, about 10 Hz) using 8 sources and a set of detectors covering motor-related cortical areas, with the probe designed using the fOLD toolbox. Children performed alternate stair touching, leaning, and walking tasks from the Kids-BESTest. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder (DCD) and four typically developing, collected during three motor and balance tasks of variable duration: alternate stair touching, leaning, and walking. Recordings were made with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS format (SNIRF). The data support time-normalization approaches for analyzing fNIRS signals during self-paced tasks.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 device (760/850 nm, about 10 Hz) using 8 sources and a set of detectors placed over sensorimotor regions, with a probe designed using the fOLD toolbox. Children performed alternate stair touching, leaning, and walking tasks (from the Kids-BESTest), with self-paced trials of varying duration.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -96,11 +96,6 @@
     },
     {
       "term": "time normalization"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -150,5 +145,11 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "78d9d6d90cdaf9510ab2998b325b6ccbacc25cc9b54cbdce4f0f2212aa98b840"
+  "funding_references": [
+    {
+      "funder_name": "Italian Ministry of Health",
+      "award_number": "43498"
+    }
+  ],
+  "source_hash": "a9f49bc14f6f0c867c4ef822c159260763d433a9f82315b0e17c86c294b01661"
 }
