@@ -36,5 +36,8 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/s25061768).",
   "EthicsApprovals": [
     "approved by the Committee for Medical Ethics UZA-UAntwerp (B300201941833)"
+  ],
+  "Funding": [
+    "Italian Ministry of Health, 43498"
   ]
 }
