@@ -2,7 +2,7 @@
 
 - Paper: Anna Falivene (first author) (2025). Time-Normalization Approach for fNIRS Data During Tasks with High Variability in Duration. Sensors. https://doi.org/10.3390/s25061768
 - Association: confirmed (data statement: raw fNIRS data of the three tasks on Zenodo 10.5281/zenodo.10124956 / deposit ReferencesAndLinks https://doi.org/10.5281/zenodo.10124956 and htt [...]; N: 8 children (4 DCD, 4 typically developing) / deposit 8 sub-* (groups 4 + 4), 24 snirf; task: alternate stair touching, leaning and walking (Kids-BESTest) / deposit TaskName Alternatestairtouching (8), Leaning (8), Walking (8); device: NIRx NIRSport2, 10.27 Hz, 760/850 nm, 8 sources, 8 detectors (dual-tip) / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 15 detectors; 30 pairs; 760/85 [...]; authors: Falivene A. (first author) ... Crippa A. / deposit same author list (Zenodo creators)).
-- Match made by the facts lane against commit 433efec105f49630b648cf0c1dff01cdda20db17; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 433efec105f4 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
