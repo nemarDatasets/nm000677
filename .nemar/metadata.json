@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during balance in children with and without developmental coordination disorder (Falivene et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder (DCD) and four typically developing, during three motor and balance control tasks. The tasks were alternate stair touching, leaning, and walking, drawn from the Kids-BESTest. Data were acquired with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS (SNIRF) format. They support time-normalization approaches for tasks with highly variable duration.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system (760/850 nm, about 10 Hz) with 8 sources and dual-tip detectors, using a probe designed with the fOLD toolbox over sensorimotor and parietal regions. Participants performed self-paced alternate stair touching, leaning (left/right), and walking tasks. Raw continuous-wave intensity was stored in SNIRF files with events for each task trial.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder (DCD) and four typically developing, collected during three motor/balance control tasks: alternate stair touching, leaning, and walking. The data were acquired with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS format (SNIRF). The dataset supports work on time-normalization of fNIRS data for tasks with highly variable duration.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 device (about 10 Hz sampling, wavelengths 760 and 850 nm, 8 sources and dual-tip detectors) over sensorimotor and parietal regions with a probe designed using the fOLD toolbox. Children performed self-paced alternate stair touching, leaning (left/right), and walking tasks from the Kids-BESTest, with events stored in the SNIRF stimulus data.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -95,7 +95,7 @@
       "term": "motor control"
     },
     {
-      "term": "motion artifacts"
+      "term": "time-normalization"
     }
   ],
   "related_identifiers": [
@@ -151,5 +151,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "9390fe8855127aa6fdc43c0a8ddd04a6618bb66b726fb5a6373686ca5976bbce"
+  "source_hash": "c9c1e15108c3a321a830a6a72b802527acf690969d708f591b73db805c481d7d"
 }
