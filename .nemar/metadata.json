@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during balance in children with and without developmental coordination disorder (Falivene et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder (DCD) and four typically developing, collected during three motor/balance control tasks: alternate stair touching, leaning, and walking. The data were acquired with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS format (SNIRF). The dataset supports work on time-normalization of fNIRS data for tasks with highly variable duration.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 device (about 10 Hz sampling, wavelengths 760 and 850 nm, 8 sources and dual-tip detectors) over sensorimotor and parietal regions with a probe designed using the fOLD toolbox. Children performed self-paced alternate stair touching, leaning (left/right), and walking tasks from the Kids-BESTest, with events stored in the SNIRF stimulus data.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder (DCD) and four typically developing, during three motor and balance control tasks: alternate stair touching, leaning, and walking. Data were acquired with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS (SNIRF) format. The tasks are self-paced with highly variable durations, which motivated the time-normalization approach described in the associated paper.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 system (760/850 nm, about 10 Hz, 8 sources and 15 detectors) using a probe designed with the fOLD toolbox. Children performed alternate stair touching, leaning, and walking tasks from the Kids-BESTest. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -95,7 +95,7 @@
       "term": "motor control"
     },
     {
-      "term": "time-normalization"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -151,5 +151,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "c9c1e15108c3a321a830a6a72b802527acf690969d708f591b73db805c481d7d"
+  "source_hash": "4bda6b2f849be151722011a211b8bae687416004aff389349a34488d1e87f289"
 }
