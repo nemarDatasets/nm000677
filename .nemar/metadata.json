@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS with motion during balance in children with and without developmental coordination disorder (Falivene et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder (DCD) and four typically developing, during three motor and balance control tasks: alternate stair touching, leaning, and walking. Data were acquired with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS (SNIRF) format. The tasks are self-paced with highly variable durations, which motivated the time-normalization approach described in the associated paper.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 system (760/850 nm, about 10 Hz, 8 sources and 15 detectors) using a probe designed with the fOLD toolbox. Children performed alternate stair touching, leaning, and walking tasks from the Kids-BESTest. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "title": "Time-normalization approach for fNIRS data during tasks with high variability in duration",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder and four typically developing, collected during three motor and balance control tasks: alternate stair touching, leaning, and walking. The tasks are self-paced and vary widely in duration, which motivates the time-normalization approach described in the associated paper. Data were recorded with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS format as SNIRF files.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 device at 760 and 850 nm, with the probe designed using the fOLD toolbox. Children performed alternate stair touching, leaning (left/right), and walking tasks from the Kids-BESTest. The files were converted to BIDS-NIRS (SNIRF) with signals left unfiltered and unresampled.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -86,16 +86,16 @@
       "term": "developmental coordination disorder"
     },
     {
-      "term": "balance"
+      "term": "balance control"
+    },
+    {
+      "term": "time normalization"
     },
     {
       "term": "children"
     },
     {
       "term": "motor control"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -149,7 +149,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "4bda6b2f849be151722011a211b8bae687416004aff389349a34488d1e87f289"
+  "source_hash": "c493ce290052659c6a178143f5f375e323e19e5b7ead9ed653e24ffbef75fb56"
 }
