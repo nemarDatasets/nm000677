@@ -1,3 +1,11 @@
+1.0.12 2026-11-29
+  - SNIRF metadata scrubbed in 24 BIDS recording(s): MeasurementDate set to 1 January of the recording year (48 tag(s) over tree and archives). Signal data unchanged.
+  - sourcedata/zenodo_10124955/Zenodo_ fNIRS data.zip: rewritten; 24 SNIRF file(s) with MeasurementDate set to 1 January. Other entries unchanged.
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/paper/ (1: 10.3390_s25061768.pdf).
+  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
+  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+
 1.0.11 2026-11-29
   - 2026-11-20: Name set to "Time-normalization approach for fNIRS data during tasks with high variability in duration" (it was "fNIRS with motion during balance in children with and without developmental coordination disorder (Falivene et al. 2025)"); this is the Name of the first upload.
   - README title set to the dataset Name (it gave an earlier name, "fNIRS with motion during balance in children with and without developmental coordination disorder (Falivene et al. 2025)").
