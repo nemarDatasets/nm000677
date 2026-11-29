@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Time-normalization approach for fNIRS data during tasks with high variability in duration",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder and four typically developing. The children performed three motor and balance control tasks of variable duration: alternate stair touching, leaning and walking. The data support a time-normalization approach for analyzing fNIRS signals during self-paced tasks. They are provided in BIDS-NIRS format as SNIRF files.",
-  "methods_description": "fNIRS data were acquired with a NIRx NIRSport2 system at about 10 Hz using 760 and 850 nm wavelengths, with 8 sources and a detector bundle over sensorimotor regions. Raw continuous-wave intensity was recorded during three tasks (alternate stair touching, leaning, walking) based on the Kids-BESTest. Optode placement was designed with the fOLD toolbox. Files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder and four typically developing. Data were collected with a NIRx NIRSport2 system during three motor and balance tasks of variable duration: alternate stair touching, leaning, and walking. The recordings support a time-normalization approach for analysing fNIRS data in tasks with high variability in duration, and are provided in BIDS-NIRS format as SNIRF files.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at about 10 Hz using 760 and 850 nm wavelengths, with 8 sources and a set of detectors placed over sensorimotor and parietal regions. Children performed alternate stair touching, leaning, and walking tasks from the Kids-BESTest. The raw continuous-wave intensity data were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,16 +83,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "developmental coordination disorder"
     },
     {
-      "term": "balance control"
+      "term": "motor control"
     },
     {
-      "term": "motor tasks"
+      "term": "balance"
     },
     {
       "term": "time normalization"
@@ -145,8 +142,6 @@
   "formats": [
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -155,5 +150,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "ef8f842439f5fd5b5b0a51516fce543ea0d43a117d581c5c494f34b09daeb730"
+  "source_hash": "cd88c4206efb044329bafcdf097cfa93baf657c7d192e69d7530226e821e3b4f"
 }
