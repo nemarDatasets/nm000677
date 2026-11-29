@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Time-normalization approach for fNIRS data during tasks with high variability in duration",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder and four typically developing. Data were collected with a NIRx NIRSport2 system during three motor and balance tasks: alternate stair touching, leaning, and walking. The dataset supports a time-normalization approach for fNIRS analysis of tasks that vary widely in duration. It is provided in BIDS-NIRS format as SNIRF files.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at about 10 Hz using 760 and 850 nm wavelengths, with 8 sources and multiple detectors over sensorimotor regions. Children performed alternate stair touching, leaning, and walking tasks from the Kids-BESTest. Event markers are stored as self-paced trials of variable duration.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder and four typically developing. Participants performed three motor and balance control tasks (alternate stair touching, leaning, and walking) of variable duration. The data support a time-normalization approach for analyzing fNIRS signals in tasks with highly variable durations, and are provided in BIDS-NIRS format as SNIRF files.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at about 10 Hz using wavelengths of 760 and 850 nm, with 8 sources and multiple detectors placed over sensorimotor regions. Raw continuous-wave intensity data were collected during three tasks from the Kids-BESTest (alternate stair touching, leaning, walking). Events mark self-paced trials of different lengths.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -137,7 +137,7 @@
     "nirs"
   ],
   "sizes": [
-    "179 MB (52 files)"
+    "213 MB (53 files)"
   ],
   "formats": [
     ".json",
