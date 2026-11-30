@@ -1,25 +1,25 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR copy
 
-## zenodo_10124955/: the original release, exactly as downloaded
+## zenodo_10124955/: the original release as downloaded, with the de-identification edits listed in CHANGES (recording dates in the files and archives listed there set to 1 January of the recording year)
 
 - Source: zenodo zenodo:10124955, DOI https://doi.org/10.5281/zenodo.10124956, URL https://zenodo.org/doi/10.5281/zenodo.10124955
 - Title (repository metadata): Time-normalization approach for fNIRS data during tasks with high variability in duration
 - Retrieved: 2026-11-03T21:19:56Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/legalcode); see LICENCE-source.txt.
-- Files: 1 of 1 original files (35,941,282 of 35,941,282 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: zenodo_10124955/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 1}.
+- Files: 1 of 1 original files (35,941,282 of 35,941,282 bytes), same relative paths as released. Archives are not unpacked; the archives rewritten for de-identification are listed in CHANGES.
+- Checksums: zenodo_10124955/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 1}. These checksums are those of the files as downloaded; files edited later (see CHANGES) no longer match them.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 3 files) are not part of the release and are not included.
 
 ## Privacy screen of the original files
 
 Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
 - Left out: 0 files (0 bytes); reasons (files): none. List: zenodo_10124955/EXCLUDED.tsv.
-- Dates and times: 1 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
+- Dates and times: at download, 1 included files contained date strings (acquisition dates/times as released by the authors). The edits listed in CHANGES set the recording dates in those files and archives to 1 January of the recording year; the BIDS recordings of this copy carry only the recording year (MeasurementDate set to 1 January).
 - The BIDS validator does not read sourcedata/.
 
 ## paper/
 
-- 10.3390_s25061768.pdf: Time-Normalization Approach for fNIRS Data During Tasks with High Variability in Duration (https://doi.org/10.3390/s25061768), submittedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
+- 10.3390_s25061768.txt: plain text of Time-Normalization Approach for fNIRS Data During Tasks with High Variability in Duration (https://doi.org/10.3390/s25061768), submittedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt. The PDF is not included in this copy.
 
 
 ## Changes in version 1.0.12 (2026-11-29)

@@ -37,8 +37,8 @@ This dataset is related to fNIRS data that were collected during three different
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 at conversion and later set to 1 January of the recording year (see CHANGES; set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 24 of 24 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -61,18 +61,18 @@ This dataset is related to fNIRS data that were collected during three different
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/zenodo_10124955/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/zenodo_10124955/: the original release files as downloaded, except for the de-identification edits listed in CHANGES (recording dates in the files and archives listed there set to 1 January of the recording year) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-- sourcedata/paper/10.3390_s25061768.pdf: open-access PDF of the paper (CC-BY).
+- sourcedata/paper/10.3390_s25061768.txt: plain text of the open-access paper (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included in this copy; the paper is cited by DOI.
 
 ## Paper and verification
 
 - Paper: Anna Falivene (first author) (2025). Time-Normalization Approach for fNIRS Data During Tasks with High Variability in Duration. Sensors. https://doi.org/10.3390/s25061768
 - Association with this dataset: confirmed (data statement: raw fNIRS data of the three tasks on Zenodo 10.5281/zenodo.10124956 / deposit ReferencesAndLinks https://doi.org/10.5281/zenodo.10124956 and htt [...]; N: 8 children (4 DCD, 4 typically developing) / deposit 8 sub-* (groups 4 + 4), 24 snirf; task: alternate stair touching, leaning and walking (Kids-BESTest) / deposit TaskName Alternatestairtouching (8), Leaning (8), Walking (8); device: NIRx NIRSport2, 10.27 Hz, 760/850 nm, 8 sources, 8 detectors (dual-tip) / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 15 detectors; 30 pairs; 760/85 [...]; authors: Falivene A. (first author) ... Crippa A. / deposit same author list (Zenodo creators)).
 - Checked against this deposit at commit 433efec105f4 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.3390_s25061768.pdf, sourcedata/paper/10.3390_s25061768.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Copy in this deposit: sourcedata/paper/10.3390_s25061768.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
 - Agrees (5): device.make (NIRx); device.sampling_rate_hz (10.27); device.wavelengths_nm (760, 850); placement.n_sources (8); participants.n (8).
 - Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (24 files) (doi:10.3390/s25061768, page 7, paragraph 50); NIRSPlacementScheme = FC3, FCz, FC4, C1, C2, CP3, CPz, CP4, FC1, FC2, C3, Cz, C4, CP1, CP2 in *_nirs.json (24 files) (doi:10.3390/s25061768, page 7, paragraph 50; note: all optode sites: 8 source sites then 7 detector sites as listed; rule: named-positions); EthicsApprovals = approved by the Committee for Medical Ethics UZA-UAntwerp (B300201941833) in dataset_description.json (doi:10.3390/s25061768, page 5, paragraph 38).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.holder (8-8 optode bundle); placement.regions (supplementary motor area, premotor cortex, inferior parietal lobule, superior pa [...]); participants.age_mean (DCD: 9.78; TD: 9.02); participants.age_sd (DCD: 0.3; TD: 0.3); participants.age_range (8, 10); participants.age_unit (years); participants.population (children, patients: developmental coordination disorder).
