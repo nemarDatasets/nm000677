@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Time-normalization approach for fNIRS data during tasks with high variability in duration",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder and four typically developing. The children performed three motor and balance control tasks: alternate stair touching, leaning, and walking. The tasks vary in duration, so the data support a time-normalization approach for fNIRS analysis. Recordings are provided in BIDS-NIRS format (SNIRF).",
-  "methods_description": "fNIRS data were acquired with a NIRx NIRSport2 system using 760 and 850 nm wavelengths, with 8 sources and multiple detectors placed over frontal-central-parietal sites. Each child performed three tasks (alternate stair touching, leaning left/right, walking) from the Kids-BESTest. Raw continuous-wave intensity data were converted to SNIRF/BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder and four typically developing. Recordings were collected during three motor and balance control tasks of variable duration: alternate stair touching, leaning, and walking. The data support a time-normalization approach for analyzing fNIRS signals during self-paced tasks. They are provided in BIDS-NIRS format as SNIRF files.",
+  "methods_description": "fNIRS data were acquired with a NIRx NIRSport2 system at about 10.27 Hz using wavelengths of 760 and 850 nm, with 8 sources and a set of detectors placed over sensorimotor areas. Children performed alternate stair touching, leaning, and walking tasks from the Kids-BESTest. The raw continuous-wave intensity signals were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,19 +83,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Developmental coordination disorder"
+      "term": "developmental coordination disorder"
     },
     {
-      "term": "Motor control"
+      "term": "balance control"
     },
     {
-      "term": "Balance"
+      "term": "motor control"
     },
     {
-      "term": "Time normalization"
+      "term": "time normalization"
     },
     {
-      "term": "Children"
+      "term": "children"
     }
   ],
   "related_identifiers": [
@@ -150,5 +150,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "0e0cc63a3b6aef961ea788fe79569a6aef6c7be144cf68935cfbb80b66f845bd"
+  "source_hash": "8c5d3b4be5016f6302d0535829d0b6c7fb7f47bcb86f98987f31f471ddab449a"
 }
