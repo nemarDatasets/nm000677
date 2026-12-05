@@ -1,3 +1,11 @@
+1.0.16 2026-12-05
+  - removed 2 redundant original source file(s) (1 x .tsv, 1 x .zip) from the release tree.
+  - normalized SourceDatasets DOI to bare identifier.
+  - added README citation section.
+  - added conditional licence and ethics status section.
+  - added factual at-a-glance summary.
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-11-30
   - CHANGES rewritten as a consistent, dated release history; no data changed.
 

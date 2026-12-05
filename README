@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 This dataset is related to fNIRS data that were collected during three different motor/balance control tasks in eight children (4 children with developmental coordination disorder (DCD) and 4 typically developing (TD) children). More specifically, the tasks performed are: -alternate stair touching [...]
 
+
+## Citation and contact
+
+Falivene, Anna, Johnson, Charlotte, Klingels, Katrijn, Meyns, Pieter, Verbecque, Evi, Hallemans, Ann, Biffi, Emilia, Piazza, Caterina, Crippa, Alessandro. "Time-normalization approach for fNIRS data during tasks with high variability in duration". https://zenodo.org/doi/10.5281/zenodo.10124955. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: zenodo (zenodo:10124955)
@@ -17,6 +22,17 @@ This dataset is related to fNIRS data that were collected during three different
 - Publication year: 2025
 - Licence stated by the source: CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/legalcode)
 - Associated paper: doi:10.3390/s25061768 (Time-Normalization Approach for fNIRS Data During Tasks with High Variability in Duration) [paper link (confirmed, reverse;title)]
+
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-NC-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: approved by the Committee for Medical Ethics UZA-UAntwerp (B300201941833).
+
+
+## At a glance
+
+- 8 participant(s); 24 SNIRF recording(s); task(s): Alternatestairtouching, Leaning, Walking; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
@@ -82,3 +98,7 @@ This dataset is related to fNIRS data that were collected during three different
 ## Known issues
 
 - Paper/report check, placement.n_detectors: the paper states 8 (doi:10.3390/s25061768, page 7, paragraph 50); the deposited data show 15 (match note: the files list 15 detectors). The data were kept as released (raw data are the reference).
+
+## Source files not included in this release
+
+The original upstream files that the BIDS conversion was made from (1 x .tsv, 1 x .zip) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
