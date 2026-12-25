@@ -8,7 +8,7 @@
 
 1.0.17 2026-12-06
 	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-	- events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 2 entries are "not documented upstream") (enrich_events).
+	- events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in an event code table (0 of 2 entries are "not documented upstream") (enrich_events).
 
 1.0.16 2026-12-05
 	- removed 2 redundant original source file(s) (1 x .tsv, 1 x .zip) from the release tree.
@@ -22,20 +22,20 @@
 	- CHANGES rewritten as a consistent, dated release history; no data changed.
 
 1.0.14 2026-11-30
-	- README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier); only the files present are listed and the paper stays cited by DOI.
-	- README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
+	- README and the source-files README: the statements that the paper PDF is included were corrected (the PDF was removed earlier); only the files present are listed and the paper stays cited by DOI.
+	- README and the source-files README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
 	- README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
-	- README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+	- README: the mapping from source codes to BIDS labels is stated to be in the subject map kept with the source files (it said the mapping was not included).
 	- code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
-	- sourcedata/README: heading no longer calls this copy private.
+	- the source-files README: heading no longer calls this copy private.
 
 1.0.13 2026-11-29
-	- Privacy: in 1 archive(s) under sourcedata/zenodo_10124955/, home-directory paths reduced; other entries unchanged.
+	- Privacy: in 1 archive(s) under the source files folder, home-directory paths reduced; other entries unchanged.
 
 1.0.12 2026-11-29
-	- Privacy: in 1 archive(s) under sourcedata/zenodo_10124955/, recording dates in the headers and SNIRF files set to 1 January of the recording year; other entries unchanged.
+	- Privacy: in 1 archive(s) under the source files folder, recording dates in the headers and SNIRF files set to 1 January of the recording year; other entries unchanged.
 	- Privacy: MeasurementDate set to 1 January of the recording year in the SNIRF files (24 files: the 24 BIDS recordings); signal data unchanged.
-	- Removed: the 3 QC plot images under code/qc/ (the QC tables are kept); the PDF copy of the paper under sourcedata/paper/ (the paper stays cited by DOI; its plain text is kept).
+	- Removed: the 3 QC plot images under code/qc/ (the QC tables are kept); the PDF copy of the paper with the source files (the paper stays cited by DOI; its plain text is kept).
 
 1.0.11 2026-11-29
 	- Name set back to "Time-normalization approach for fNIRS data during tasks with high variability in duration", the Name of the first upload.
@@ -43,7 +43,7 @@
 	- Before this version, on 2026-11-20, the Name had been set to "Time-normalization approach for fNIRS data during tasks with high variability in duration".
 
 1.0.10 2026-11-18
-	- sourcedata/LICENCE-source.txt: wording on redistribution corrected; the source licence permits redistribution.
+	- the source licence note: wording on redistribution corrected; the source licence permits redistribution.
 
 1.0.9 2026-11-18
 	- LICENSE added with the full licence text; Version field added to dataset_description.json.
@@ -71,15 +71,15 @@
 
 1.0.2 2026-11-09
 	- Comparison with the associated paper added: code/paper_match/ and the README section "Paper and verification".
-	- sourcedata/paper/10.3390_s25061768.txt added: plain text of the paper.
+	- paper text added: plain text of the paper.
 	- dataset_description.json: EthicsApprovals added.
 	- *_nirs.json (24 files): ManufacturersModelName and NIRSPlacementScheme added from the associated paper; no value read from the data changed.
 	- README "Known issues": 1 difference between the paper and the data recorded; the data were kept.
 
 1.0.1 2026-11-05
-	- sourcedata/zenodo_10124955/ added: the 1 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); sourcedata/README and sourcedata/LICENCE-source.txt describe origin and licence.
+	- the source files folder added: the 1 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); the source-files README and the source licence note describe origin and licence.
 	- code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
-	- sourcedata/paper/ added: PDF copy of the open-access paper with its licence note (LICENSE.txt).
+	- paper folder added: PDF copy of the open-access paper with its licence note (LICENSE.txt).
 	- code/qc/ added: QC results (unit and channel-layout checks, with three plot images).
 	- code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
 	- Name changed to "fNIRS during variable-duration tasks in developmental coordination disorder (Falivene et al. 2025)"; README title updated to match.

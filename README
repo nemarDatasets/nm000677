@@ -37,7 +37,7 @@ There are 168 events. trial_type is the stimulus name stored in the source file,
 
 ## Recordings
 
-- NIRx NIRSport2, raw continuous-wave intensity at 760 and 850 nm, sampled at 10.1725 Hz. The paper gives the rate as 10.27 Hz; the value here is the one in the files.
+- NIRx NIRSport2, raw continuous-wave intensity at 760 and 850 nm, sampled at 10.1725 Hz (10.17 Hz when rounded). The paper gives the rate as 10.27 Hz; the value here is the one in the files.
 - 60 channels per recording: 30 source-detector pairs at two wavelengths, from 8 sources and 15 detectors. The paper states 8 dual-tip detectors; the files list 15 detector positions.
 - Optode positions are those stored in the source files. Their coordinate frame is not stated.
 

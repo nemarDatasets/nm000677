@@ -13,6 +13,6 @@
  "size_gb": "0.04",
  "n_files": "1",
  "bids_compliant": "no",
- "local_path": "/path/to/work/fnirs500-20261103/data/zenodo/10124955",
+ "local_path": "work/fnirs500-20261103/data/zenodo/10124955",
  "title": "Time-normalization approach for fNIRS data during tasks with high variability in duration"
 }
