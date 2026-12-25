@@ -1,0 +1,12 @@
+* annex.largefiles=(largerthan=100kb)and(not(mimetype=text/*))
+*.snirf annex.largefiles=anything
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.md annex.largefiles=nothing
+*.py annex.largefiles=nothing
+*.sh annex.largefiles=nothing
+*.txt annex.largefiles=nothing
+README* annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+LICENSE* annex.largefiles=nothing
+derivatives/neuralreport/** annex.largefiles=nothing

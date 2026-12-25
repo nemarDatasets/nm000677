@@ -4,7 +4,7 @@
  "checked": 24,
  "files": [
   {
-   "file": "sub-SD1/nirs/sub-SD1_task-Alternatestairtouching_nirs.snirf",
+   "file": "sub-04/nirs/sub-04_task-Alternatestairtouching_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -31,7 +31,7 @@
    "problems": []
   },
   {
-   "file": "sub-SD1/nirs/sub-SD1_task-Leaning_nirs.snirf",
+   "file": "sub-04/nirs/sub-04_task-Leaning_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -58,7 +58,7 @@
    "problems": []
   },
   {
-   "file": "sub-SD1/nirs/sub-SD1_task-Walking_nirs.snirf",
+   "file": "sub-04/nirs/sub-04_task-Walking_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -85,7 +85,7 @@
    "problems": []
   },
   {
-   "file": "sub-SD2/nirs/sub-SD2_task-Alternatestairtouching_nirs.snirf",
+   "file": "sub-01/nirs/sub-01_task-Alternatestairtouching_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -112,7 +112,7 @@
    "problems": []
   },
   {
-   "file": "sub-SD2/nirs/sub-SD2_task-Leaning_nirs.snirf",
+   "file": "sub-01/nirs/sub-01_task-Leaning_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -139,7 +139,7 @@
    "problems": []
   },
   {
-   "file": "sub-SD2/nirs/sub-SD2_task-Walking_nirs.snirf",
+   "file": "sub-01/nirs/sub-01_task-Walking_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -166,7 +166,7 @@
    "problems": []
   },
   {
-   "file": "sub-SD3/nirs/sub-SD3_task-Alternatestairtouching_nirs.snirf",
+   "file": "sub-05/nirs/sub-05_task-Alternatestairtouching_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -193,7 +193,7 @@
    "problems": []
   },
   {
-   "file": "sub-SD3/nirs/sub-SD3_task-Leaning_nirs.snirf",
+   "file": "sub-05/nirs/sub-05_task-Leaning_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -220,7 +220,7 @@
    "problems": []
   },
   {
-   "file": "sub-SD3/nirs/sub-SD3_task-Walking_nirs.snirf",
+   "file": "sub-05/nirs/sub-05_task-Walking_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -247,7 +247,7 @@
    "problems": []
   },
   {
-   "file": "sub-SD4/nirs/sub-SD4_task-Alternatestairtouching_nirs.snirf",
+   "file": "sub-03/nirs/sub-03_task-Alternatestairtouching_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -274,7 +274,7 @@
    "problems": []
   },
   {
-   "file": "sub-SD4/nirs/sub-SD4_task-Leaning_nirs.snirf",
+   "file": "sub-03/nirs/sub-03_task-Leaning_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -301,7 +301,7 @@
    "problems": []
   },
   {
-   "file": "sub-SD4/nirs/sub-SD4_task-Walking_nirs.snirf",
+   "file": "sub-03/nirs/sub-03_task-Walking_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: SD"
    ],
@@ -328,7 +328,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST1/nirs/sub-ST1_task-Alternatestairtouching_nirs.snirf",
+   "file": "sub-08/nirs/sub-08_task-Alternatestairtouching_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],
@@ -355,7 +355,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST1/nirs/sub-ST1_task-Leaning_nirs.snirf",
+   "file": "sub-08/nirs/sub-08_task-Leaning_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],
@@ -382,7 +382,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST1/nirs/sub-ST1_task-Walking_nirs.snirf",
+   "file": "sub-08/nirs/sub-08_task-Walking_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],
@@ -409,7 +409,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST2/nirs/sub-ST2_task-Alternatestairtouching_nirs.snirf",
+   "file": "sub-02/nirs/sub-02_task-Alternatestairtouching_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],
@@ -436,7 +436,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST2/nirs/sub-ST2_task-Leaning_nirs.snirf",
+   "file": "sub-02/nirs/sub-02_task-Leaning_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],
@@ -463,7 +463,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST2/nirs/sub-ST2_task-Walking_nirs.snirf",
+   "file": "sub-02/nirs/sub-02_task-Walking_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],
@@ -490,7 +490,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST3/nirs/sub-ST3_task-Alternatestairtouching_nirs.snirf",
+   "file": "sub-07/nirs/sub-07_task-Alternatestairtouching_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],
@@ -517,7 +517,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST3/nirs/sub-ST3_task-Leaning_nirs.snirf",
+   "file": "sub-07/nirs/sub-07_task-Leaning_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],
@@ -544,7 +544,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST3/nirs/sub-ST3_task-Walking_nirs.snirf",
+   "file": "sub-07/nirs/sub-07_task-Walking_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],
@@ -571,7 +571,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST4/nirs/sub-ST4_task-Alternatestairtouching_nirs.snirf",
+   "file": "sub-06/nirs/sub-06_task-Alternatestairtouching_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],
@@ -598,7 +598,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST4/nirs/sub-ST4_task-Leaning_nirs.snirf",
+   "file": "sub-06/nirs/sub-06_task-Leaning_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],
@@ -625,7 +625,7 @@
    "problems": []
   },
   {
-   "file": "sub-ST4/nirs/sub-ST4_task-Walking_nirs.snirf",
+   "file": "sub-06/nirs/sub-06_task-Walking_nirs.snirf",
    "warnings": [
     "Unable to map the following column(s) to MNE:\ngroup: ST"
    ],

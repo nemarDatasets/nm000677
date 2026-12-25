@@ -1,106 +1,50 @@
 # Time-normalization approach for fNIRS data during tasks with high variability in duration
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3390%2Fs25061768-blue)](https://doi.org/10.3390/s25061768)
-
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
-## Original description (repository metadata, shortened)
-
-This dataset is related to fNIRS data that were collected during three different motor/balance control tasks in eight children (4 children with developmental coordination disorder (DCD) and 4 typically developing (TD) children). More specifically, the tasks performed are: -alternate stair touching [...]
-
-
-## Citation and contact
-
-Falivene, Anna, Johnson, Charlotte, Klingels, Katrijn, Meyns, Pieter, Verbecque, Evi, Hallemans, Ann, Biffi, Emilia, Piazza, Caterina, Crippa, Alessandro. "Time-normalization approach for fNIRS data during tasks with high variability in duration". https://zenodo.org/doi/10.5281/zenodo.10124955. This deposit is a signal-identical BIDS conversion of that release.
+This dataset holds functional near-infrared spectroscopy (fNIRS) recordings of 8 children aged 8 to 10 years, 4 with developmental coordination disorder (DCD) and 4 typically developing, during three motor and balance tasks. It has 24 recordings, one per child and task, 1.257 hours in total. It is a BIDS-NIRS conversion of a public Zenodo release.
 
 ## Source
 
-- Repository: zenodo (zenodo:10124955)
-- Dataset DOI: https://doi.org/10.5281/zenodo.10124956
-- URL: https://zenodo.org/doi/10.5281/zenodo.10124955
-- Creators (repository metadata): Falivene, Anna; Johnson, Charlotte; Klingels, Katrijn; Meyns, Pieter; Verbecque, Evi; Hallemans, Ann; Biffi, Emilia; Piazza, Caterina; Crippa, Alessandro
-- Publication year: 2025
-- Licence stated by the source: CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/legalcode)
-- Associated paper: doi:10.3390/s25061768 (Time-Normalization Approach for fNIRS Data During Tasks with High Variability in Duration) [paper link (confirmed, reverse;title)]
+- Record: Time-normalization approach for fNIRS data during tasks with high variability in duration, by Falivene, Johnson, Klingels, Meyns, Verbecque, Hallemans, Biffi, Piazza and Crippa (2025)
+- URL: https://zenodo.org/records/10124956
+- DOI: https://doi.org/10.5281/zenodo.10124956
+- Paper: Time-Normalization Approach for fNIRS Data During Tasks with High Variability in Duration, Sensors 2025, https://doi.org/10.3390/s25061768
+- Licence: CC BY-NC 4.0 (CC-BY-NC-4.0), as stated by the Zenodo record
 
+Please cite the record and the paper.
 
-## Licence and ethics status (2026-12-05)
+## What is in this dataset
 
-- Licence recorded for this deposit: CC-BY-NC-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: approved by the Committee for Medical Ethics UZA-UAntwerp (B300201941833).
+- sub-01 to sub-08: 24 SNIRF recordings with their channels.tsv, events.tsv and JSON sidecars, and optode positions per participant.
+- derivatives/fnirs-montage/: optode and channel positions mapped to fsaverage space (heuristic; see its README).
+- derivatives/neuralreport/: an automatic quality report.
+- code/: the conversion scripts and the records of the checks made during conversion. They are kept as documentation. Working-directory paths were replaced by placeholders, and the scripts need the source archive, which must be downloaded from Zenodo.
 
-
-## At a glance
-
-- 8 participant(s); 24 SNIRF recording(s); task(s): Alternatestairtouching, Leaning, Walking; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 24 of 24 selected (snirf files in the release); subjects: 8; total duration: 1.257 h.
-- fNIRS recording files found by the census, by format: {'snirf': 24}. Only the snirf files were converted.
-- Tasks (BIDS task labels): Alternatestairtouching, Leaning, Walking.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1440}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+Not included: the original Zenodo archive (one ZIP file), any table linking participants here to the source codes, and the text or PDF of the paper. Versions before 1.0.16 contained the archive and such a table. All 24 SNIRF recordings of the archive were converted.
 
 ## Participants
 
-- participants.tsv lists the 8 converted subjects. Columns group come from the source participants.tsv or the recording file headers (8 subjects).
-- group holds the prefix of the source code (SD or ST). The release does not define the prefixes; its description states 4 children with developmental coordination disorder (DCD) and 4 typically developing (TD) children, which matches 4 SD and 4 ST codes.
-- Paper (doi:10.3390/s25061768): eight children aged 8-10 years. Per-child age and sex are not in the release.
-- Census value, population: clinical: developmental coordination disorder (source: metadata text).
+Labels are neutral and were assigned in an order unrelated to the source codes. The group (DCD or typically developing), age and sex of individual children are not given here. The paper reports mean ages of 9.78 years (DCD group, 3 boys) and 9.02 years (typically developing group, 2 boys).
+
+## Tasks and events
+
+| task label | task in the source record | events |
+| --- | --- | --- |
+| Alternatestairtouching | tapping a stool alternately with the left and right foot, as fast and controlled as possible | steps (40) |
+| Leaning | leaning sideways as far as possible while seated | LeanL (35), LeanR (45) |
+| Walking | walking 6 metres over level ground | BWA (48) |
+
+There are 168 events. trial_type is the stimulus name stored in the source file, and durations differ because the tasks are self-paced. In one Leaning recording the source file labels all 10 events LeanR, while the other seven have 5 LeanL and 5 LeanR; this was kept as released. Some source files store the same stimulus group twice. Each event is listed once in events.tsv, and the SNIRF files keep the duplicates.
+
+## Recordings
+
+- NIRx NIRSport2, raw continuous-wave intensity at 760 and 850 nm, sampled at 10.1725 Hz. The paper gives the rate as 10.27 Hz; the value here is the one in the files.
+- 60 channels per recording: 30 source-detector pairs at two wavelengths, from 8 sources and 15 detectors. The paper states 8 dual-tip detectors; the files list 15 detector positions.
+- Optode positions are those stored in the source files. Their coordinate frame is not stated.
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 at conversion and later set to 1 January of the recording year (see CHANGES; set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 24 of 24 converted files open with mne.io.read_raw_snirf (MNE-Python).
+The SNIRF files are the source SNIRF files with edited metadata tags: SubjectID holds the label used here, MeasurementDate is set to 1 January of the recording year, and tags other than units, manufacturer, model, software version and time of day were dropped. Signals, time vectors, probe and stimuli were not changed: no filter, resampling, cropping or rescaling was applied.
 
-## Optode positions
+## Ethics
 
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). Coordinate frame: Optode positions as stored in the source file probe (3-D, mm). The source does not state the frame; the paper states the probe was designed with the fOLD toolbox. Positions were not transformed or replaced by a template.
-- Census position class: (b) 3D positions, subject/unstated frame.
-
-## Events
-
-- 168 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- 10 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
-- trial_type is the SNIRF stim name: steps (alternate stair touching), LeanL / LeanR (leaning left / right), BWA (walking). Durations are those stored in the source stim data (self-paced trials of different lengths).
-- Condition labels found by the census: LeanR; steps; BWA; LeanL.
-
-## Known gaps
-
-- Source ST_3 leaning recording: both of its (identical) stim groups label all 10 events LeanR; the other leaning recordings have 5 LeanL and 5 LeanR. Kept as in the source..
-- For each child the three task files share one acquisition date and number and their time vectors start at different offsets; they appear to be task segments of one recording session..
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/zenodo_10124955/: the original release files as downloaded, except for the de-identification edits listed in CHANGES (recording dates in the files and archives listed there set to 1 January of the recording year) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-- sourcedata/paper/10.3390_s25061768.txt: plain text of the open-access paper (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included in this copy; the paper is cited by DOI.
-
-## Paper and verification
-
-- Paper: Anna Falivene (first author) (2025). Time-Normalization Approach for fNIRS Data During Tasks with High Variability in Duration. Sensors. https://doi.org/10.3390/s25061768
-- Association with this dataset: confirmed (data statement: raw fNIRS data of the three tasks on Zenodo 10.5281/zenodo.10124956 / deposit ReferencesAndLinks https://doi.org/10.5281/zenodo.10124956 and htt [...]; N: 8 children (4 DCD, 4 typically developing) / deposit 8 sub-* (groups 4 + 4), 24 snirf; task: alternate stair touching, leaning and walking (Kids-BESTest) / deposit TaskName Alternatestairtouching (8), Leaning (8), Walking (8); device: NIRx NIRSport2, 10.27 Hz, 760/850 nm, 8 sources, 8 detectors (dual-tip) / deposit NIRx NIRSport 2; 10.1725 Hz; 8 sources, 15 detectors; 30 pairs; 760/85 [...]; authors: Falivene A. (first author) ... Crippa A. / deposit same author list (Zenodo creators)).
-- Checked against this deposit at commit 433efec105f4 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.3390_s25061768.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
-- Agrees (5): device.make (NIRx); device.sampling_rate_hz (10.27); device.wavelengths_nm (760, 850); placement.n_sources (8); participants.n (8).
-- Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (24 files) (doi:10.3390/s25061768, page 7, paragraph 50); NIRSPlacementScheme = FC3, FCz, FC4, C1, C2, CP3, CPz, CP4, FC1, FC2, C3, Cz, C4, CP1, CP2 in *_nirs.json (24 files) (doi:10.3390/s25061768, page 7, paragraph 50; note: all optode sites: 8 source sites then 7 detector sites as listed; rule: named-positions); EthicsApprovals = approved by the Committee for Medical Ethics UZA-UAntwerp (B300201941833) in dataset_description.json (doi:10.3390/s25061768, page 5, paragraph 38).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.holder (8-8 optode bundle); placement.regions (supplementary motor area, premotor cortex, inferior parietal lobule, superior pa [...]); participants.age_mean (DCD: 9.78; TD: 9.02); participants.age_sd (DCD: 0.3; TD: 0.3); participants.age_range (8, 10); participants.age_unit (years); participants.population (children, patients: developmental coordination disorder).
-- Disagrees (1): placement.n_detectors: deposit 15, paper 8. The data were kept; see Known issues.
-- Ethics (paper): "approved by the Committee for Medical Ethics UZA-UAntwerp (B300201941833)" (doi:10.3390/s25061768, page 5, paragraph 38); consent: "Parents, on behalf of their children, signed official informed consent to participate in the study.".
-
-## Known issues
-
-- Paper/report check, placement.n_detectors: the paper states 8 (doi:10.3390/s25061768, page 7, paragraph 50); the deposited data show 15 (match note: the files list 15 detectors). The data were kept as released (raw data are the reference).
-
-## Source files not included in this release
-
-The original upstream files that the BIDS conversion was made from (1 x .tsv, 1 x .zip) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+The paper states: "This study was conducted in accordance with the Declaration of Helsinki and approved by the Committee for Medical Ethics UZA-UAntwerp (B300201941833)." It also states: "Parents, on behalf of their children, signed official informed consent to participate in the study."

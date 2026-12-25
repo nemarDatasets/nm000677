@@ -16,12 +16,11 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.10124956",
-    "https://zenodo.org/doi/10.5281/zenodo.10124955",
     "https://doi.org/10.3390/s25061768"
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "f39c2bb7ec",
       "CodeURL": "https://github.com/nemarDatasets/nm000677/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -30,15 +29,17 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.10124956",
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.10124955"
+      "URL": "https://zenodo.org/records/10124956",
+      "Version": "Zenodo record 10124956, published 2025"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/s25061768).",
   "EthicsApprovals": [
-    "approved by the Committee for Medical Ethics UZA-UAntwerp (B300201941833)"
+    "This study was conducted in accordance with the Declaration of Helsinki and approved by the Committee for Medical Ethics UZA-UAntwerp (B300201941833)."
   ],
   "Funding": [
-    "Italian Ministry of Health, 43498"
+    "Italian Ministry of Health (Ricerca Corrente)",
+    "Research Foundation - Flanders (FWO), grant number 43498"
   ],
-  "Version": "1.0.17"
+  "Version": "1.1.0"
 }
