@@ -1,4 +1,5 @@
 1.0.17 2026-12-06
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 2 entries are "not documented upstream") (enrich_events).
 
 1.0.16 2026-12-05
