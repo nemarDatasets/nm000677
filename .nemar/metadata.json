@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Time-normalization approach for fNIRS data during tasks with high variability in duration",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight children aged 8-10 years, four with developmental coordination disorder and four typically developing. Data were collected during three motor and balance control tasks of highly variable duration: alternate stair touching, leaning, and walking. It supports a time-normalization approach for fNIRS analysis and is provided as a BIDS-NIRS (SNIRF) conversion of the original Zenodo release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at about 10.17 Hz using 760 and 850 nm wavelengths, with the probe designed using the fOLD toolbox. Children performed alternate stair touching, leaning (left/right), and walking tasks from the Kids-BESTest. Raw continuous-wave intensity data were stored in SNIRF files with task events.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 8 children aged 8-10 years, 4 with developmental coordination disorder and 4 typically developing, during three self-paced motor and balance tasks: alternate stair touching, seated leaning and walking. The dataset supports a time-normalization approach for fNIRS data in tasks whose duration varies widely. It is a BIDS-NIRS conversion of a public Zenodo release and contains 24 recordings.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at 760 and 850 nm, sampled at about 10.17 Hz. Each recording has 60 channels (30 source-detector pairs at two wavelengths) from 8 sources and 15 detectors. Each child performed three tasks: alternate stair touching, seated sideways leaning and walking 6 m. Events were self-paced, so durations vary. SNIRF files were converted to BIDS with edited metadata tags and unchanged signals.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,19 +83,22 @@
       "term": "fNIRS"
     },
     {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
       "term": "developmental coordination disorder"
     },
     {
-      "term": "motor control"
-    },
-    {
-      "term": "balance"
+      "term": "children"
     },
     {
       "term": "time normalization"
     },
     {
-      "term": "children"
+      "term": "motor tasks"
+    },
+    {
+      "term": "balance"
     }
   ],
   "related_identifiers": [
@@ -118,16 +121,18 @@
       "identifier": "https://nemar.org/dataset/nm000677",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.10124955",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
     {
+      "funder_name": "Italian Ministry of Health (Ricerca Corrente)"
+    },
+    {
       "funder_name": "Italian Ministry of Health",
+      "award_title": "Ricerca Corrente"
+    },
+    {
+      "funder_name": "Research Foundation - Flanders (FWO)",
       "award_number": "43498"
     }
   ],
@@ -137,9 +142,10 @@
     "nirs"
   ],
   "sizes": [
-    "213 MB (53 files)"
+    "265 MB (77 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -149,5 +155,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "57ffc9bf342de39aa0009049939f28ec19cb466df80ffdbf76545736c99bf41e"
+  "source_hash": "09f0c38f74dcb24047b09c0e9c28f954b9324c21432443a31e1fffd945abdba6"
 }
