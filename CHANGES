@@ -61,7 +61,7 @@
 	- Paper DOI badge added to the README.
 
 1.0.5 2026-11-13
-	- code/paper_match/: wording of the notes edited; no fact or value changed.
+	- internal paper-match directory (removed): wording of the notes edited; no fact or value changed.
 
 1.0.4 2026-11-12
 	- derivatives/fnirs-montage/ added: montage derivative with the optode and channel positions of the recordings (23 files).
@@ -70,7 +70,7 @@
 	- Funding added to dataset_description.json (1 entry, from the Crossref record of the paper or the DataCite record of the source dataset).
 
 1.0.2 2026-11-09
-	- Comparison with the associated paper added: code/paper_match/ and the README section "Paper and verification".
+	- Comparison with the associated paper added: internal paper-match directory (removed) and the README section "Paper and verification".
 	- paper text added: plain text of the paper.
 	- dataset_description.json: EthicsApprovals added.
 	- *_nirs.json (24 files): ManufacturersModelName and NIRSPlacementScheme added from the associated paper; no value read from the data changed.
