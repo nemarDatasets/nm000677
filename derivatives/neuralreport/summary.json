@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-25T16:32:12+00:00",
+  "generated_at": "2026-12-26T13:03:12+00:00",
   "dataset_id": "nm000677",
   "dataset_title": "Time-normalization approach for fNIRS data during tasks with high variability in duration",
   "modality": "fnirs",
@@ -206,7 +206,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261225T163156Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261226T130253Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "f80566369a9838dc",
+      "cache_root": "e5e5cf03f25573b9",
       "complete": true
     },
-    "generated_at": "2026-12-25T16:31:56+00:00",
-    "invocation_id": "5cee7067e9cd4fde95c83e0223a187d4",
+    "generated_at": "2026-12-26T13:02:53+00:00",
+    "invocation_id": "52950aba1aa54069ac8f6f26c2772330",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0004170536994934082,
-        "overview": 0.0014464855194091797,
-        "data_volume": 0.002782464027404785,
-        "study_overview": 0.6368817687034607,
-        "sensor3d": 0.0003193467855453491,
-        "events": 0.023059621453285217,
-        "evoked": 6.839632987976074e-06,
-        "decoding": 3.039836883544922e-06,
-        "drop_grid": 5.0514936447143555e-06,
-        "encoding": 4.082918167114258e-06,
-        "connectivity": 4.4405460357666016e-06,
-        "config": 0.018076732754707336,
-        "runtime": 0.0003355741500854492
+        "verdict": 0.0002637803554534912,
+        "overview": 0.0007423162460327148,
+        "data_volume": 0.0020044445991516113,
+        "study_overview": 0.48118525743484497,
+        "sensor3d": 0.0001761913299560547,
+        "events": 0.013420909643173218,
+        "evoked": 3.6507844924926758e-06,
+        "decoding": 2.0116567611694336e-06,
+        "drop_grid": 2.4884939193725586e-06,
+        "encoding": 2.4586915969848633e-06,
+        "connectivity": 2.771615982055664e-06,
+        "config": 0.005367264151573181,
+        "runtime": 0.00013591349124908447
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-25T16:31:56+00:00",
+      "recorded_at": "2026-12-26T13:02:53+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "inline",
         "analysis": "77cf1e970aef43f976c35967c7c34b281ebb4adf1d9ff4cf2a113f71960fecb5"
       },
-      "total_s": 5.731515899300575,
-      "accounted_s": 5.350216507911682,
-      "overhead_s": 0.3812993913888931,
+      "total_s": 14.27987091243267,
+      "accounted_s": 14.085940152406693,
+      "overhead_s": 0.1939307600259781,
       "phases": {
-        "events loading (Study.run)": 4.147859916090965,
-        "events url map": 0.3003007024526596,
-        "figures build": 0.002286195755004883,
-        "verdict": 0.0006420761346817017,
-        "report + figures": 0.8991276174783707
+        "events loading (Study.run)": 13.502288401126862,
+        "events url map": 0.021806195378303528,
+        "figures build": 0.0015166550874710083,
+        "verdict": 0.0003194361925125122,
+        "report + figures": 0.5600094646215439
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261225T163156Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T130253Z_validation.single.html"
   },
   "failures": []
 }
