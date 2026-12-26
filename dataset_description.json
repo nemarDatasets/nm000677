@@ -30,7 +30,7 @@
     {
       "DOI": "10.5281/zenodo.10124956",
       "URL": "https://zenodo.org/records/10124956",
-      "Version": "Zenodo record 10124956, published 2025"
+      "Version": "10124956"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/s25061768).",
@@ -41,5 +41,5 @@
     "Italian Ministry of Health (Ricerca Corrente)",
     "Research Foundation - Flanders (FWO), grant number 43498"
   ],
-  "Version": "1.1.0"
+  "Version": "1.1.1"
 }

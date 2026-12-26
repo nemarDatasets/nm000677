@@ -1,6 +1,6 @@
 # Time-normalization approach for fNIRS data during tasks with high variability in duration
 
-This dataset holds functional near-infrared spectroscopy (fNIRS) recordings of 8 children aged 8 to 10 years, 4 with developmental coordination disorder (DCD) and 4 typically developing, during three motor and balance tasks. It has 24 recordings, one per child and task, 1.257 hours in total. It is a BIDS-NIRS conversion of a public Zenodo release.
+This BIDS-NIRS conversion contains raw functional near-infrared spectroscopy (fNIRS) recordings of 8 children aged 8 to 10 years, 4 with developmental coordination disorder (DCD) and 4 typically developing, during three motor and balance tasks. It has 24 recordings, one per child and task, 1.257 hours in total.
 
 ## Source
 
@@ -12,18 +12,18 @@ This dataset holds functional near-infrared spectroscopy (fNIRS) recordings of 8
 
 Please cite the record and the paper.
 
-## What is in this dataset
+## Contents
 
 - sub-01 to sub-08: 24 SNIRF recordings with their channels.tsv, events.tsv and JSON sidecars, and optode positions per participant.
 - derivatives/fnirs-montage/: optode and channel positions mapped to fsaverage space (heuristic; see its README).
 - derivatives/neuralreport/: an automatic quality report.
-- code/: the conversion scripts and the records of the checks made during conversion. They are kept as documentation. Working-directory paths were replaced by placeholders, and the scripts need the source archive, which must be downloaded from Zenodo.
+- code/: the conversion scripts and the records of the checks made during conversion. They are kept as documentation. The scripts reflect the original conversion. Running them requires the Zenodo archive and configuration files omitted from this release.
 
-Not included: the original Zenodo archive (one ZIP file), any table linking participants here to the source codes, and the text or PDF of the paper. Versions before 1.0.16 contained the archive and such a table. All 24 SNIRF recordings of the archive were converted.
+Not included: the original Zenodo archive (one ZIP file), any table linking participants here to the source codes, and the text or PDF of the paper. All 24 SNIRF recordings from Zenodo record 10124956 were converted. Earlier Git revisions contain the source archive and subject map.
 
 ## Participants
 
-Labels are neutral and were assigned in an order unrelated to the source codes. The group (DCD or typically developing), age and sex of individual children are not given here. The paper reports mean ages of 9.78 years (DCD group, 3 boys) and 9.02 years (typically developing group, 2 boys).
+Labels are neutral and were assigned in an order unrelated to the source codes. The group (DCD or typically developing), age and sex of individual children are not given here.
 
 ## Tasks and events
 
@@ -33,7 +33,7 @@ Labels are neutral and were assigned in an order unrelated to the source codes. 
 | Leaning | leaning sideways as far as possible while seated | LeanL (35), LeanR (45) |
 | Walking | walking 6 metres over level ground | BWA (48) |
 
-There are 168 events. trial_type is the stimulus name stored in the source file, and durations differ because the tasks are self-paced. In one Leaning recording the source file labels all 10 events LeanR, while the other seven have 5 LeanL and 5 LeanR; this was kept as released. Some source files store the same stimulus group twice. Each event is listed once in events.tsv, and the SNIRF files keep the duplicates.
+There are 168 events. trial_type is the stimulus name stored in the source file, and durations differ because the tasks are self-paced. In one Leaning recording the source file labels all 10 events LeanR, while the other seven have 5 LeanL and 5 LeanR; this was kept as released. In that recording, both stimulus groups have the same name.
 
 ## Recordings
 
@@ -43,7 +43,9 @@ There are 168 events. trial_type is the stimulus name stored in the source file,
 
 ## Conversion
 
-The SNIRF files are the source SNIRF files with edited metadata tags: SubjectID holds the label used here, MeasurementDate is set to 1 January of the recording year, and tags other than units, manufacturer, model, software version and time of day were dropped. Signals, time vectors, probe and stimuli were not changed: no filter, resampling, cropping or rescaling was applied.
+The conversion retains the optical intensity samples, relative time vectors, probe geometry and stimuli. It also retains three accelerometer axes and three gyroscope axes in each SNIRF file. No filtering, resampling or time normalization was applied during conversion.
+
+The SNIRF files were rebuilt with neutral metadata. SubjectID contains the numeric part of the BIDS label. MeasurementDate and MeasurementTime are fixed placeholders (1985-01-01 and 00:00:00) in every file. The remaining metadata tags describe units and, in 15 files, the manufacturer. The paper identifies the NIRx NIRSport2 as the instrument for the study, so all 24 recording sidecars specify the manufacturer and model.
 
 ## Ethics
 
