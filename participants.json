@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "Neutral participant label assigned for this dataset; it does not encode the diagnostic group"
+    "Description": "Neutral participant label"
   }
 }

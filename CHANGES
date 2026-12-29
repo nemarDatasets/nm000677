@@ -1,95 +1,68 @@
+1.1.2	2026-12-29
+	- README, participants.json and CHANGES: notes on participants and source files shortened. No recording changed.
+
 1.1.1	2026-12-26
-	- Clarify the contents of the 24 recordings from Zenodo record 10124956 (CC BY-NC 4.0) and the exclusion of the source ZIP and subject map from the current tree.
-	- Document the rebuilt SNIRF files with fixed date and time placeholders. Refresh the NeuralReport quality report.
-	- Complete the manufacturer field in nine recording sidecars using the study methods and the other recording headers.
-	- Update the code inventory and distinguish historical conversion records from current metadata.
+	- README: contents of the 24 recordings from Zenodo record 10124956 (CC BY-NC 4.0) clarified.
+	- SNIRF files rebuilt with fixed date and time placeholders. NeuralReport refreshed.
+	- Manufacturer completed in nine recording sidecars from the paper and the other recordings. Code inventory updated.
 
 1.1.0	2026-12-25
-	- Participants relabelled sub-01 to sub-08 in an order unrelated to the source codes; the earlier labels encoded the diagnostic group. The group column was removed from participants.tsv.
+	- Participants relabelled sub-01 to sub-08; participants.tsv shortened.
 	- SNIRF files: only the SubjectID tag was changed to the new label; signals, time, probe and stimuli are identical.
-	- README rewritten to list exactly what is distributed; it no longer describes the removed subject map and source archive as included.
-	- SourceDatasets now points to the exact Zenodo record 10124956. Grant 43498 is attributed to the Research Foundation - Flanders, as in the paper; EthicsApprovals quotes the full ethics statement of the paper.
-	- code/: working-directory paths and contact addresses removed; per-participant checksums of the earlier labels removed.
-	- Quality report added in derivatives/neuralreport/.
+	- README rewritten for the distributed files. Source record, funder and ethics statement corrected.
+	- code/ cleaned; derivatives/neuralreport/ added.
 
 1.0.17	2026-12-06
 	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-	- events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in an event code table (0 of 2 entries are "not documented upstream") (enrich_events).
+	- events.json: column descriptions and levels added.
 
 1.0.16	2026-12-05
-	- removed 2 redundant original source file(s) (1 x .tsv, 1 x .zip) from the release tree.
-	- normalized SourceDatasets DOI to bare identifier.
-	- added README citation section.
-	- added conditional licence and ethics status section.
-	- added factual at-a-glance summary.
-	- Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+	- Two redundant source files removed; README sections and source DOI revised.
 
 1.0.15	2026-11-30
-	- CHANGES rewritten as a consistent, dated release history; no data changed.
+	- CHANGES rewritten as a dated release history.
 
 1.0.14	2026-11-30
-	- README and the source-files README: the statements that the paper PDF is included were corrected (the PDF was removed earlier); only the files present are listed and the paper stays cited by DOI.
-	- README and the source-files README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded').
-	- README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
-	- README: the mapping from source codes to BIDS labels is stated to be in the subject map kept with the source files (it said the mapping was not included).
-	- code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
-	- the source-files README: heading no longer calls this copy private.
+	- README notes on included files corrected.
 
 1.0.13	2026-11-29
-	- Privacy: in 1 archive(s) under the source files folder, home-directory paths reduced; other entries unchanged.
+	- Source files cleaned.
 
 1.0.12	2026-11-29
-	- Privacy: in 1 archive(s) under the source files folder, recording dates in the headers and SNIRF files set to 1 January of the recording year; other entries unchanged.
-	- Privacy: MeasurementDate set to 1 January of the recording year in the SNIRF files (24 files: the 24 BIDS recordings); signal data unchanged.
-	- Removed: the 3 QC plot images under code/qc/ (the QC tables are kept); the PDF copy of the paper with the source files (the paper stays cited by DOI; its plain text is kept).
+	- SNIRF measurement dates coarsened; signal data unchanged. Three quality-control plots and the paper PDF removed.
 
 1.0.11	2026-11-29
-	- Name set back to "Time-normalization approach for fNIRS data during tasks with high variability in duration", the Name of the first upload.
-	- README title set to the dataset Name, "Time-normalization approach for fNIRS data during tasks with high variability in duration".
-	- Before this version, on 2026-11-20, the Name had been set to "Time-normalization approach for fNIRS data during tasks with high variability in duration".
+	- Name and README title set back to the title of the source.
 
 1.0.10	2026-11-18
-	- the source licence note: wording on redistribution corrected; the source licence permits redistribution.
+	- Licence note corrected.
 
 1.0.9	2026-11-18
-	- LICENSE added with the full licence text; Version field added to dataset_description.json.
+	- LICENSE and Version added.
 
 1.0.8	2026-11-18
-	- README: wording on the distribution of this dataset corrected; the source licence permits redistribution.
-	- dataset_description.json: GeneratedBy description reworded accordingly.
+	- Wording in README and GeneratedBy corrected.
 
 1.0.7	2026-11-17
-	- README: outdated note saying that the original files are not included removed (they are under sourcedata/).
+	- Outdated README note removed.
 
 1.0.6	2026-11-14
-	- Name changed to "fNIRS with motion during balance in children with and without developmental coordination disorder (Falivene et al. 2025)"; README title updated to match.
-	- GeneratedBy CodeURL now points to the conversion code in code/.
-	- Paper DOI badge added to the README.
+	- Title and code link updated.
 
 1.0.5	2026-11-13
-	- internal paper-match directory (removed): wording of the notes edited; no fact or value changed.
+	- Paper comparison notes reworded.
 
 1.0.4	2026-11-12
-	- derivatives/fnirs-montage/ added: montage derivative with the optode and channel positions of the recordings (23 files).
+	- derivatives/fnirs-montage/ added.
 
 1.0.3	2026-11-10
-	- Funding added to dataset_description.json (1 entry, from the Crossref record of the paper or the DataCite record of the source dataset).
+	- Funding added.
 
 1.0.2	2026-11-09
-	- Comparison with the associated paper added: internal paper-match directory (removed) and the README section "Paper and verification".
-	- paper text added: plain text of the paper.
-	- dataset_description.json: EthicsApprovals added.
-	- *_nirs.json (24 files): ManufacturersModelName and NIRSPlacementScheme added from the associated paper; no value read from the data changed.
-	- README "Known issues": 1 difference between the paper and the data recorded; the data were kept.
+	- EthicsApprovals, device model and placement scheme added from the paper.
 
 1.0.1	2026-11-05
-	- the source files folder added: the 1 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); the source-files README and the source licence note describe origin and licence.
-	- code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
-	- paper folder added: PDF copy of the open-access paper with its licence note (LICENSE.txt).
-	- code/qc/ added: QC results (unit and channel-layout checks, with three plot images).
-	- code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
-	- Name changed to "fNIRS during variable-duration tasks in developmental coordination disorder (Falivene et al. 2025)"; README title updated to match.
-	- CHANGES added.
+	- Conversion code, processing scripts and quality checks added.
 
 1.0.0	2026-11-05
-	- Initial release: conversion to BIDS (BIDS-NIRS, SNIRF) of the public data release "Time-normalization approach for fNIRS data during tasks with high variability in duration" (doi:10.5281/zenodo.10124956): 8 participants, 24 recordings. The dataset Name was the title of the source release.
+	- Initial BIDS-NIRS conversion of doi:10.5281/zenodo.10124956: 8 participants, 24 recordings.

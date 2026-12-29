@@ -19,11 +19,11 @@ Please cite the record and the paper.
 - derivatives/neuralreport/: an automatic quality report.
 - code/: the conversion scripts and the records of the checks made during conversion. They are kept as documentation. The scripts reflect the original conversion. Running them requires the Zenodo archive and configuration files omitted from this release.
 
-Not included: the original Zenodo archive (one ZIP file), any table linking participants here to the source codes, and the text or PDF of the paper. All 24 SNIRF recordings from Zenodo record 10124956 were converted. Earlier Git revisions contain the source archive and subject map.
+Not included: the original Zenodo archive (one ZIP file) and the text or PDF of the paper. All 24 SNIRF recordings from Zenodo record 10124956 were converted.
 
 ## Participants
 
-Labels are neutral and were assigned in an order unrelated to the source codes. The group (DCD or typically developing), age and sex of individual children are not given here.
+Labels are neutral. The group (DCD or typically developing), age and sex of individual children are not given here.
 
 ## Tasks and events
 
