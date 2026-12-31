@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000677-blue)](https://doi.org/10.82901/nemar.nm000677)
+
 # Time-normalization approach for fNIRS data during tasks with high variability in duration
 
 This BIDS-NIRS conversion contains raw functional near-infrared spectroscopy (fNIRS) recordings of 8 children aged 8 to 10 years, 4 with developmental coordination disorder (DCD) and 4 typically developing, during three motor and balance tasks. It has 24 recordings, one per child and task, 1.257 hours in total.
